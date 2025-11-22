@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>เมื่อผมกลายเป็นแมวของเขา</title>
+<style>
+  body { margin: 0; background: #000; color: white; font-family: "Prompt", sans-serif; line-height: 1.7; }
+  .header { background: #ffd500; padding: 20px; text-align: center; position: relative; }
+  .header a {
+    background: black; padding: 8px 15px; text-decoration: none;
+    color: #ffd500; border-radius: 10px; font-weight: bold;
+    position: absolute; right: 20px; top: 50%; transform: translateY(-50%);
+  }
+  .container { padding: 30px; max-width: 900px; margin: auto; }
+  h1 { color: #ffd500; margin-top: 30px; }
+  .img-box img { width: 100%; border-radius: 15px; border: 2px solid #ffd500; }
+  p { margin-bottom: 12px; }
+</style>
+<link rel="stylesheet" href="storycss.css">
+</head>
+<body>
+
+<div class="header">
+  <span class="header-title">ชื่อเรื่อง</span>
+    <a href="index.html">กลับหน้าแรก</a>
+</div>
+
+<div class="container">
+    <div class="story-details-section">
+        <div class="story-image-box">
+            <img src="story25.jpg" alt="เมื่อผมกลายเป็นแมวของเขา">
+        </div>
+        <div class="story-info">
+            <h2>เมื่อผมกลายเป็นแมวของเขา</h2>
+            <div class="author">โดย นักเขียน BL E</div>
+            
+            <div class="stats-row">
+                <div class="stat-box">วิว 575</div>
+                <div class="stat-box">ถูกใจ 125</div>
+            </div>
+
+            <div class="tag-row">
+                <a href="#" class="tag-box">#BL #เหนือธรรมชาติ #ตลก #สัตว์</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="story-content">
+        <h1>บทนำ</h1>
+        <p>'ซัน' ชายหนุ่มที่ถูกสาปให้กลายเป็นแมว. เขาถูกเก็บไปเลี้ยงโดย 'มาร์ค' เจ้านายสุดหล่อที่เขาแอบชอบ. ซันต้องหาทางกลับร่างเดิมพร้อมกับปกปิดความลับไม่ให้มาร์ครู้.</p>
+
+        <h1>เนื้อเรื่อง</h1>
+        <p>
+       เมฆ ชายหนุ่มผู้มีพลังพิเศษในการแปลงร่างเป็นแมวได้โดยไม่ตั้งใจ. เขาตื่นขึ้นมาในร่างแมวสีส้มตัวอ้วนในตรอกมืดๆ. ด้วยความหิวและหวาดกลัว เขาได้พบกับ 'พายุ' นักเขียนนิยายชื่อดังที่กำลังเดินกลับบ้าน. พายุเก็บเมฆไปเลี้ยงและตั้งชื่อให้ว่า 'ส้ม'.
+เมฆในร่างแมวได้ใช้ชีวิตอย่างสุขสบายภายใต้การดูแลของพายุ. เขาได้เห็นพายุในทุกแง่มุม ทั้งตอนที่ทำงานอย่างจริงจังและตอนที่อ่อนโยนกับเขา. เมฆตกหลุมรักพายุอย่างเงียบๆ. เขาพยายามทำตัวน่ารักและขี้อ้อนเพื่อให้พายุมีความสุข. คืนหนึ่งที่พายุทำงานหนักจนหลับไป เมฆก็กลับร่างเป็นมนุษย์โดยไม่ตั้งใจ. พายุตื่นขึ้นมาและตกใจเมื่อเห็นชายหนุ่มเปลือยกายอยู่ข้างๆ.
+พายุยอมรับเรื่องราวเหนือธรรมชาติของเมฆ. ความสัมพันธ์ของพวกเขาเปลี่ยนจากเจ้าของกับสัตว์เลี้ยงเป็นความรักที่แปลกใหม่. เมฆในร่างมนุษย์ยังคงมีนิสัยขี้อ้อนเหมือนแมว ทำให้พายุเอ็นดูไม่น้อย. พวกเขาต้องเก็บความลับนี้ไว้จากโลกภายนอก. ความรักที่เริ่มต้นจากความเข้าใจในความแตกต่าง ทำให้ทั้งสองค้นพบความสุขที่แท้จริง.
+        </p>
+        
+        <div class="hashtags">#อ่านดี #นิยายวาย #แมว</div>
+    </div>
+</div>
+     <!-- ===== แถบเรื่องแนะนำ ===== -->
+    <section class="works-section">
+      <div class="works-header">
+        <h3>เรื่องแนะนำจากหน้านี้</h3>
+        <a href="index.html" class="works-more">ดูทั้งหมด</a>
+      </div>
+
+      <div class="works-carousel">
+        <button class="works-nav works-prev" type="button">&#10094;</button>
+
+        <div class="works-track" id="recommend-strip">
+          <!-- การ์ด JS จะถูกเติมที่นี่ -->
+        </div>
+
+        <button class="works-nav works-next" type="button">&#10095;</button>
+      </div>
+    </section>
+
+  <!-- ต้องใส่ตรงนี้! -->
+  <script src="recommend.js"></script>
+  <script>
+    initRecommendCarousel(25, 30); 
+  </script>
+</body>
+</html>

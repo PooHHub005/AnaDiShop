@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>หมอผีกับวิญญาณสุดหล่อ</title>
+<style>
+  body { margin: 0; background: #000; color: white; font-family: "Prompt", sans-serif; line-height: 1.7; }
+  .header { background: #ffd500; padding: 20px; text-align: center; position: relative; }
+  .header a {
+    background: black; padding: 8px 15px; text-decoration: none;
+    color: #ffd500; border-radius: 10px; font-weight: bold;
+    position: absolute; right: 20px; top: 50%; transform: translateY(-50%);
+  }
+  .container { padding: 30px; max-width: 900px; margin: auto; }
+  h1 { color: #ffd500; margin-top: 30px; }
+  .img-box img { width: 100%; border-radius: 15px; border: 2px solid #ffd500; }
+  p { margin-bottom: 12px; }
+</style>
+<link rel="stylesheet" href="storycss.css">
+</head>
+<body>
+
+<div class="header">
+  <span class="header-title">ชื่อเรื่อง</span>
+    <a href="index.html">กลับหน้าแรก</a>
+</div>
+
+<div class="container">
+    <div class="story-details-section">
+        <div class="story-image-box">
+            <img src="story28.jpg" alt="หมอผีกับวิญญาณสุดหล่อ">
+        </div>
+        <div class="story-info">
+            <h2>หมอผีกับวิญญาณสุดหล่อ</h2>
+            <div class="author">โดย นักเขียน BL H</div>
+            
+            <div class="stats-row">
+                <div class="stat-box">วิว 620</div>
+                <div class="stat-box">ถูกใจ 134</div>
+            </div>
+
+            <div class="tag-row">
+                <a href="#" class="tag-box">#BL #เหนือธรรมชาติ #ตลก #วิญญาณ</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="story-content">
+        <h1>บทนำ</h1>
+        <p>'เตชิน' หมอผีหนุ่มที่ต้องมาอยู่ร่วมกับ 'ภูผา' วิญญาณสุดหล่อที่ตายอย่างปริศนา. พวกเขาต้องร่วมมือกันไขคดีฆาตกรรมของภูผา และความใกล้ชิดก็ทำให้เกิดความรู้สึกที่ซับซ้อน.</p>
+
+        <h1>เนื้อเรื่อง</h1>
+        <p>
+       'ภูผา' หมอผีหนุ่มผู้มีสัมผัสพิเศษ สามารถมองเห็นและสื่อสารกับวิญญาณได้. เขาได้พบกับ 'สายลม' วิญญาณหนุ่มหล่อที่ถูกผูกมัดไว้กับบ้านหลังเก่า. สายลมเป็นวิญญาณที่ขี้เล่นและกวนประสาท ทำให้ภูผาต้องปวดหัวอยู่เสมอ. ภูผาพยายามช่วยสายลมให้หลุดพ้นจากพันธนาการ แต่ยิ่งสืบเรื่องราวของสายลมมากเท่าไหร่ ภูผาก็ยิ่งผูกพันกับวิญญาณตนนี้มากขึ้น. พวกเขาใช้ชีวิตร่วมกันอย่างแปลกประหลาด ภูผาทำอาหารให้สายลม "กิน" และสายลมก็คอยปกป้องภูผาจากวิญญาณร้ายอื่นๆ. เมื่อภูผาพบวิธีที่จะทำให้สายลมกลับมามีชีวิตอีกครั้ง เขาต้องเผชิญหน้ากับความเสี่ยงครั้งใหญ่. ความรักที่เกิดขึ้นระหว่างคนเป็นกับวิญญาณทำให้ภูผายอมทำทุกอย่างเพื่อคนรัก
+        </p>
+        
+        <div class="hashtags">#อ่านดี #นิยายวาย #หมอผี</div>
+    </div>
+</div>
+     <!-- ===== แถบเรื่องแนะนำ ===== -->
+    <section class="works-section">
+      <div class="works-header">
+        <h3>เรื่องแนะนำจากหน้านี้</h3>
+        <a href="index.html" class="works-more">ดูทั้งหมด</a>
+      </div>
+
+      <div class="works-carousel">
+        <button class="works-nav works-prev" type="button">&#10094;</button>
+
+        <div class="works-track" id="recommend-strip">
+          <!-- การ์ด JS จะถูกเติมที่นี่ -->
+        </div>
+
+        <button class="works-nav works-next" type="button">&#10095;</button>
+      </div>
+    </section>
+
+  <!-- ต้องใส่ตรงนี้! -->
+  <script src="recommend.js"></script>
+  <script>
+    initRecommendCarousel(28, 30); 
+  </script>
+</body>
+</html>

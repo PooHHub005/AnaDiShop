@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>เชฟของผมคือแวมไพร์</title>
+<style>
+  body { margin: 0; background: #000; color: white; font-family: "Prompt", sans-serif; line-height: 1.7; }
+  .header { background: #ffd500; padding: 20px; text-align: center; position: relative; }
+  .header a {
+    background: black; padding: 8px 15px; text-decoration: none;
+    color: #ffd500; border-radius: 10px; font-weight: bold;
+    position: absolute; right: 20px; top: 50%; transform: translateY(-50%);
+  }
+  .container { padding: 30px; max-width: 900px; margin: auto; }
+  h1 { color: #ffd500; margin-top: 30px; }
+  .img-box img { width: 100%; border-radius: 15px; border: 2px solid #ffd500; }
+  p { margin-bottom: 12px; }
+</style>
+<link rel="stylesheet" href="storycss.css">
+</head>
+<body>
+
+<div class="header">
+  <span class="header-title">ชื่อเรื่อง</span>
+    <a href="index.html">กลับหน้าแรก</a>
+</div>
+
+<div class="container">
+    <div class="story-details-section">
+        <div class="story-image-box">
+            <img src="story29.jpg" alt="เชฟของผมคือแวมไพร์">
+        </div>
+        <div class="story-info">
+            <h2>เชฟของผมคือแวมไพร์</h2>
+            <div class="author">โดย นักเขียน BL I</div>
+            
+            <div class="stats-row">
+                <div class="stat-box">วิว 635</div>
+                <div class="stat-box">ถูกใจ 137</div>
+            </div>
+
+            <div class="tag-row">
+                <a href="#" class="tag-box">#BL #แวมไพร์ #อาหาร #โรแมนติก</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="story-content">
+        <h1>บทนำ</h1>
+        <p>'ไทม์' นักชิมอาหารที่บังเอิญไปพบกับ 'ลูคัส' เชฟหนุ่มผู้ลึกลับที่แท้จริงแล้วคือแวมไพร์. ความรักที่เริ่มต้นจากความหิวจะจบลงด้วยการเป็นอาหารหรือความรัก?</p>
+
+        <h1>เนื้อเรื่อง</h1>
+        <p>
+        'คิมหันต์' นักชิมอาหารชื่อดัง ได้เดินทางไปร้านอาหารลับแห่งหนึ่งในยุโรป และได้พบกับ 'ราฟาเอล' เชฟหนุ่มผู้มีเสน่ห์ลึกลับ. ราฟาเอลเป็นแวมไพร์ที่ใช้ชีวิตอยู่ท่ามกลางมนุษย์มานานหลายศตวรรษ. คิมหันต์หลงใหลในรสชาติอาหารของราฟาเอล และราฟาเอลก็หลงใหลในกลิ่นอายของคิมหันต์. ความสัมพันธ์ของพวกเขาเริ่มต้นจากการเป็นลูกค้ากับเชฟ แต่ไม่นานคิมหันต์ก็ค้นพบความลับของราฟาเอล. แทนที่จะกลัว คิมหันต์กลับรู้สึกตื่นเต้น. ราฟาเอลเปิดเผยโลกของแวมไพร์ให้คิมหันต์ได้รู้จัก. พวกเขาต้องเผชิญหน้ากับกลุ่มแวมไพร์เก่าที่ต่อต้านความสัมพันธ์กับมนุษย์. ราฟาเอลต้องเลือกระหว่างการใช้ชีวิตอมตะกับการอยู่เคียงข้างคิมหันต์. สุดท้าย ราฟาเอลตัดสินใจสละความเป็นแวมไพร์บางส่วนเพื่อใช้ชีวิตร่วมกับคิมหันต์.
+        </p>
+        
+        <div class="hashtags">#อ่านดี #นิยายวาย #แวมไพร์</div>
+    </div>
+</div>
+     <!-- ===== แถบเรื่องแนะนำ ===== -->
+    <section class="works-section">
+      <div class="works-header">
+        <h3>เรื่องแนะนำจากหน้านี้</h3>
+        <a href="index.html" class="works-more">ดูทั้งหมด</a>
+      </div>
+
+      <div class="works-carousel">
+        <button class="works-nav works-prev" type="button">&#10094;</button>
+
+        <div class="works-track" id="recommend-strip">
+          <!-- การ์ด JS จะถูกเติมที่นี่ -->
+        </div>
+
+        <button class="works-nav works-next" type="button">&#10095;</button>
+      </div>
+    </section>
+
+  <!-- ต้องใส่ตรงนี้! -->
+  <script src="recommend.js"></script>
+  <script>
+    initRecommendCarousel(29, 30); 
+  </script>
+</body>
+</html>

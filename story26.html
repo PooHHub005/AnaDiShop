@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>รักต้องห้ามขององค์ชายและองครักษ์</title>
+<style>
+  body { margin: 0; background: #000; color: white; font-family: "Prompt", sans-serif; line-height: 1.7; }
+  .header { background: #ffd500; padding: 20px; text-align: center; position: relative; }
+  .header a {
+    background: black; padding: 8px 15px; text-decoration: none;
+    color: #ffd500; border-radius: 10px; font-weight: bold;
+    position: absolute; right: 20px; top: 50%; transform: translateY(-50%);
+  }
+  .container { padding: 30px; max-width: 900px; margin: auto; }
+  h1 { color: #ffd500; margin-top: 30px; }
+  .img-box img { width: 100%; border-radius: 15px; border: 2px solid #ffd500; }
+  p { margin-bottom: 12px; }
+</style>
+<link rel="stylesheet" href="storycss.css">
+</head>
+<body>
+
+<div class="header">
+  <span class="header-title">ชื่อเรื่อง</span>
+    <a href="index.html">กลับหน้าแรก</a>
+</div>
+
+<div class="container">
+    <div class="story-details-section">
+        <div class="story-image-box">
+            <img src="story26.jpg" alt="รักต้องห้ามขององค์ชายและองครักษ์">
+        </div>
+        <div class="story-info">
+            <h2>รักต้องห้ามขององค์ชายและองครักษ์</h2>
+            <div class="author">โดย นักเขียน BL F</div>
+            
+            <div class="stats-row">
+                <div class="stat-box">วิว 590</div>
+                <div class="stat-box">ถูกใจ 128</div>
+            </div>
+
+            <div class="tag-row">
+                <a href="#" class="tag-box">#BL #ย้อนยุค #ราชวงศ์ #รักต้องห้าม</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="story-content">
+        <h1>บทนำ</h1>
+        <p>'องค์ชายเจย์' ต้องแต่งงานกับเจ้าหญิงจากต่างแดนเพื่อความมั่นคงของอาณาจักร แต่หัวใจของเขากลับมอบให้กับ 'คิมหันต์' องครักษ์ส่วนตัวที่เติบโตมาด้วยกัน.</p>
+
+        <h1>เนื้อเรื่อง</h1>
+        <p>
+        องค์ชายเจย์ ผู้มีหน้าที่ต้องแต่งงานเพื่อความมั่นคงของอาณาจักร แต่หัวใจของเขากลับมอบให้กับ คิมหันต์ องครักษ์ส่วนตัวที่เติบโตมาด้วยกัน. ความรักของพวกเขาเป็นความลับที่ต้องซ่อนไว้จากสายตาของราชสำนัก. คืนหนึ่ง องค์ชายเจย์สารภาพความรู้สึกของเขาต่อคิมหันต์ และทั้งสองก็ตัดสินใจที่จะเก็บความรักนี้ไว้เป็นความลับ. แต่ความลับก็ถูกเปิดเผย. เมื่อราชินีสั่งให้คิมหันต์ออกจากวัง องค์ชายเจย์ตัดสินใจสละราชสมบัติเพื่อความรัก. ราชินีเห็นความรักที่แท้จริงของพวกเขาและยอมรับความสัมพันธ์. องค์ชายเจย์และคิมหันต์จึงได้ครองรักกันอย่างมีความสุข.
+        </p>
+        
+        <div class="hashtags">#อ่านดี #นิยายวาย #องครักษ์</div>
+    </div>
+</div>
+     <!-- ===== แถบเรื่องแนะนำ ===== -->
+    <section class="works-section">
+      <div class="works-header">
+        <h3>เรื่องแนะนำจากหน้านี้</h3>
+        <a href="index.html" class="works-more">ดูทั้งหมด</a>
+      </div>
+
+      <div class="works-carousel">
+        <button class="works-nav works-prev" type="button">&#10094;</button>
+
+        <div class="works-track" id="recommend-strip">
+          <!-- การ์ด JS จะถูกเติมที่นี่ -->
+        </div>
+
+        <button class="works-nav works-next" type="button">&#10095;</button>
+      </div>
+    </section>
+
+  <!-- ต้องใส่ตรงนี้! -->
+  <script src="recommend.js"></script>
+  <script>
+    initRecommendCarousel(26, 30); 
+  </script>
+</body>
+</html>
